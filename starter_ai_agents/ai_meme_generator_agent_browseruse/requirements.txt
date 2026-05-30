@@ -1,5 +1,5 @@
 streamlit
-browser-use==0.1.45
+browser-use==0.12.9
 playwright==1.49.1 
 langchain-openai
 langchain-anthropic
